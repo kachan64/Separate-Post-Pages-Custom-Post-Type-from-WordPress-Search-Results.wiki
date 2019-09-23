@@ -27,16 +27,4 @@ Example:
 ![](https://i.imgur.com/C0qhAJ6.png)
 To resolve this, you will need to have 2 while have post. Inside each layout of your choice which is wrapped around by your div wrapper and also if conditions for post types.
 
-- If have posts
--- If post type is
---- Div wrapper #1
----- While have posts
----- End While
---- Close Div Wrapper #1
--- Else if post type is
---- Div wrapper #2
----- While have posts
----- End While
---- Close Div Wrapper #2
--- End if
-- End if
+![](https://i.imgur.com/DdDElW4.png)
