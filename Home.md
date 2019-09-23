@@ -20,3 +20,23 @@ check search.php
 Source:
 https://stackoverflow.com/questions/3914846/separate-post-and-pages-from-wordpress-search-results
 https://thomasgriffin.io/how-to-include-custom-post-types-in-wordpress-search-results/#targetText=By%20default%2C%20custom%20post%20types,queried%20and%20searched%20by%20WordPress.
+
+## My template don't look right. How to resolve?
+You will come across cases where you have 2 div wrappers outside of the loop that defines different layout of your post type.
+Example: 
+![](https://i.imgur.com/C0qhAJ6.png)
+To resolve this, you will need to have 2 while have post. Inside each layout of your choice which is wrapped around by your div wrapper and also if conditions for post types.
+
+- If have posts
+-- If post type is
+--- Div wrapper #1
+---- While have posts
+---- End While
+--- Close Div Wrapper #1
+-- Else if post type is
+--- Div wrapper #2
+---- While have posts
+---- End While
+--- Close Div Wrapper #2
+-- End if
+- End if
